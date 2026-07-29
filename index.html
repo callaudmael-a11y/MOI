@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>SOS Hyperphagie</title>
+<meta name="description" content="Bouton d'urgence pour traverser une crise d'hyperphagie : questions rapides, techniques immédiates, contacts d'aide.">
+<meta name="theme-color" content="#d7263d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SOS">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ======================= ACCUEIL ======================= -->
+  <section id="view-home" class="view view-active" data-view="home">
+    <header class="topbar">
+      <span class="brand">SOS Hyperphagie</span>
+      <button class="icon-btn" data-nav="settings" aria-label="Réglages">⚙️</button>
+    </header>
+
+    <div class="home-hero">
+      <p class="hero-sub">Tu traverses un moment difficile.<br>On va s'en sortir, une étape à la fois.</p>
+
+      <button id="btn-sos" class="sos-button" data-nav="quiz">
+        <span class="sos-ring"></span>
+        <span class="sos-label">J'AI UNE ENVIE<br>MAINTENANT</span>
+      </button>
+
+      <button class="link-btn" data-nav="results" data-mode="skip">
+        Pas le temps pour les questions → aide-moi directement
+      </button>
+    </div>
+
+    <div class="home-grid">
+      <button class="tile" data-nav="tool" data-tool="breathing">
+        <span class="tile-emoji">🫁</span><span>Respiration guidée</span>
+      </button>
+      <button class="tile" data-nav="tool" data-tool="timer">
+        <span class="tile-emoji">⏳</span><span>J'attends 10 min</span>
+      </button>
+      <button class="tile" data-nav="tool" data-tool="grounding">
+        <span class="tile-emoji">🌿</span><span>Ancrage 5-4-3-2-1</span>
+      </button>
+      <button class="tile" data-nav="tool" data-tool="contacts">
+        <span class="tile-emoji">📞</span><span>Contacts d'aide</span>
+      </button>
+      <button class="tile" data-nav="journal">
+        <span class="tile-emoji">📓</span><span>Mon journal</span>
+      </button>
+      <button class="tile" data-nav="tool" data-tool="compassion">
+        <span class="tile-emoji">💛</span><span>Phrases d'ancrage</span>
+      </button>
+    </div>
+
+    <p class="privacy-note">🔒 Rien de ce que tu écris ici ne quitte ton téléphone.</p>
+  </section>
+
+  <!-- ======================= QUIZ ======================= -->
+  <section id="view-quiz" class="view" data-view="quiz">
+    <header class="topbar">
+      <button class="icon-btn" data-nav="home" aria-label="Retour">←</button>
+      <div class="progress-track"><div id="quiz-progress" class="progress-fill"></div></div>
+      <span style="width:2.2rem"></span>
+    </header>
+    <div id="quiz-body" class="quiz-body"></div>
+  </section>
+
+  <!-- ======================= RESULTATS / PLAN ======================= -->
+  <section id="view-results" class="view" data-view="results">
+    <header class="topbar">
+      <button class="icon-btn" data-nav="home" aria-label="Retour">←</button>
+      <span class="brand">Ton plan tout de suite</span>
+      <span style="width:2.2rem"></span>
+    </header>
+    <div id="results-body" class="results-body"></div>
+  </section>
+
+  <!-- ======================= OUTILS ======================= -->
+  <section id="view-tool" class="view" data-view="tool">
+    <header class="topbar">
+      <button class="icon-btn" data-nav-back aria-label="Retour">←</button>
+      <span id="tool-title" class="brand">Outil</span>
+      <span style="width:2.2rem"></span>
+    </header>
+    <div id="tool-body" class="tool-body"></div>
+  </section>
+
+  <!-- ======================= JOURNAL ======================= -->
+  <section id="view-journal" class="view" data-view="journal">
+    <header class="topbar">
+      <button class="icon-btn" data-nav="home" aria-label="Retour">←</button>
+      <span class="brand">Mon journal</span>
+      <span style="width:2.2rem"></span>
+    </header>
+    <div id="journal-body" class="journal-body"></div>
+  </section>
+
+  <!-- ======================= REGLAGES ======================= -->
+  <section id="view-settings" class="view" data-view="settings">
+    <header class="topbar">
+      <button class="icon-btn" data-nav="home" aria-label="Retour">←</button>
+      <span class="brand">Réglages</span>
+      <span style="width:2.2rem"></span>
+    </header>
+    <div id="settings-body" class="settings-body"></div>
+  </section>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
